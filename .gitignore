@@ -1,0 +1,21 @@
+.anchor
+.DS_Store
+target/
+**/*.rs.bk
+node_modules/
+test-ledger/
+.yarn
+.surfpool
+
+# Local secrets and keypairs
+.env
+.env.*
+!.env.example
+**/*-keypair.json
+**/id.json
+
+# Local tooling and logs
+.idea/
+.vscode/
+*.log
+*.swp
