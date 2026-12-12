@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solana Counter</title>
+    <script type="module" crossorigin src="/assets/index-BQg0VT0b.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BXRs1J8u.css">
+  </head>
+  <body>
+    <main class="card">
+      <header>
+        <h1>Solana Counter</h1>
+        <span class="badge">devnet</span>
+      </header>
+
+      <!-- 1. Wallet -->
+      <section>
+        <h2>1. Wallet</h2>
+        <select id="wallet-select"></select>
+        <div class="row">
+          <button id="btn-connect">Conectar</button>
+          <button id="btn-disconnect" class="secondary" hidden>Desconectar</button>
+        </div>
+        <p class="muted" id="wallet-address">No conectada</p>
+      </section>
+
+      <!-- 2. Cuenta del contador -->
+      <section>
+        <h2>2. Contador</h2>
+        <label for="counter-address">Dirección de la cuenta</label>
+        <input id="counter-address" placeholder="Conecta tu wallet o pega una dirección" />
+        <p class="muted" id="previous-address"></p>
+        <p class="muted">Al conectar se muestra tu PDA. Para una cuenta anterior, pega su dirección.</p>
+        <div class="row">
+          <input id="initial-value" type="number" min="0" value="0" title="Valor inicial" />
+          <button id="btn-initialize">Iniciar</button>
+          <button id="btn-fetch" class="secondary">Consultar</button>
+        </div>
+        <div class="value" id="counter-value">—</div>
+        <p class="muted" id="counter-authority"></p>
+      </section>
+
+      <!-- 3. Acciones -->
+      <section>
+        <h2>3. Acciones</h2>
+        <div class="row">
+          <button id="btn-decrement">− Decrementar</button>
+          <button id="btn-increment">+ Incrementar</button>
+          <button id="btn-close" class="danger">Cerrar</button>
+        </div>
+      </section>
+
+      <p id="status" class="status"></p>
+    </main>
+  </body>
+</html>
