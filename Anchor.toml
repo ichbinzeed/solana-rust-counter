@@ -6,7 +6,7 @@ skip_local_validator = true
 resolution = true
 skip-lint = false
 
-[programs.localnet]
+[programs.devnet]
 counter = "86bxGLTbxkWvtMkt7JUBhf79APLxvMz4sWStSq2vqweV"
 
 [provider]
